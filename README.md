@@ -10,6 +10,17 @@ Give her a name, an email, a username, a domain, or a photo. She opens a case, r
 web, reads the metadata, maps the infrastructure, and draws everything she finds into a knowledge graph that
 grows while you watch. Runs on macOS and Windows, powered by Claude, ChatGPT, Gemini, or a local model of your own.
 
+https://aetheria.tools/
+
+https://aetheria.tools/
+
+https://aetheria.tools/
+
+https://aetheria.tools/
+
+https://aetheria.tools/
+
+
 <br/>
 
 [![Join the Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/zjawxkDZVP)
