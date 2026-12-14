@@ -4,21 +4,13 @@
 
 # Aether
 
-### An AI-driven OSINT analyst that lives on your desktop.
+### An AI OSINT agent that lives on your desktop.
 
 Give her a name, an email, a username, a domain, or a photo. She opens a case, runs the target across the open
 web, reads the metadata, maps the infrastructure, and draws everything she finds into a knowledge graph that
 grows while you watch. Runs on macOS and Windows, powered by Claude, ChatGPT, Gemini, or a local model of your own.
 
-https://aetheria.tools/
-
-https://aetheria.tools/
-
-https://aetheria.tools/
-
-https://aetheria.tools/
-
-https://aetheria.tools/
+**Prefer the browser? The hosted version runs at [aetheria.tools](https://aetheria.tools/).**
 
 
 <br/>
@@ -51,9 +43,9 @@ https://aetheria.tools/
 
 ---
 
-### please don't use this to dox the innocent >:(
+### Only for investigations you're allowed to run
 
-Seriously. Aether is for people and systems you're actually allowed to look into: your own exposure, folks who
+Aether is for people and systems you're actually allowed to look into: your own exposure, folks who
 asked you to check theirs, and lab or CTF boxes you own. She only reads what's already public or shown by a
 platform. She won't break authentication, get past bot-detection, phish, or take over accounts, and those
 limits are baked into how she works. Point her at a stranger you have no business investigating and you're the
